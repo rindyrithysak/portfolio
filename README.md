@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
@@ -30,3 +31,32 @@ If you are developing a production application, we recommend enabling type-aware
 ```
 
 See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+=======
+# Rindy Rithysak · IT Support
+
+A React portfolio built with Vite.
+
+## Run locally
+
+```sh
+npm ci
+npm run dev
+```
+
+## Build
+
+```sh
+npm run build
+```
+
+The production site is generated in `dist/`.
+
+## Deploy to GitHub Pages
+
+The workflow in `.github/workflows/deploy.yml` builds the site and deploys
+`dist/` to GitHub Pages whenever changes are pushed to `main`.
+
+In the repository's **Settings → Pages**, set the build and deployment source
+to **GitHub Actions**. The expected site URL is
+https://rindyrithysak.github.io/portfolio/.
+>>>>>>> 40154b14f150bd5e3977f20278f1de8db9cf2cac
