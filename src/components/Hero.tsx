@@ -10,7 +10,7 @@ const Hero: React.FC = () => {
           <span className="sparkle bl">🌸</span>
           <span className="sparkle br">💫</span>
           <div className="profile-wrapper">
-            <img src="/Nika.png" alt="Profile" className="profile-img" />
+            <img src={`${import.meta.env.BASE_URL}Nika.png`} alt="Profile" className="profile-img" />
           </div>
           <span className="badge">✨ Portfolio ✨</span>
           <h1>Hok Nika</h1>
