@@ -1,10 +1,6 @@
 {
   "$schema": "./node_modules/oxlint/configuration_schema.json",
-<<<<<<< HEAD
   "plugins": ["react", "typescript", "oxc"],
-=======
-  "plugins": ["react", "oxc"],
->>>>>>> 40154b14f150bd5e3977f20278f1de8db9cf2cac
   "rules": {
     "react/rules-of-hooks": "error",
     "react/only-export-components": ["warn", { "allowConstantExport": true }]
